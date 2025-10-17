@@ -1,0 +1,5 @@
+Sales Dashboard Insights
+1. West region recorded the highest sales overall.
+2. Technology category contributed the most profit.
+3. Sales peaked during November and December months.
+4. Central region showed lowest profitability.
